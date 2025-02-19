@@ -47,7 +47,7 @@ https://api.forumos.cloud
     - **Descrição:** Ocorreu um erro inesperado no servidor.
 
 ### **2. Criar Novo Post**
-- **Endpoint:** `/post/novo`
+- **Endpoint:** `/post/add`
 - **Método HTTP:** `POST`
 - **Descrição:** Cria um novo post.
 - **Corpo da Requisição:**
